@@ -1,3 +1,4 @@
+# Material collection
 
 ![image](https://github.com/apetsiuk/Blender-Materials-Compositing-GeometryNodes/assets/35607411/f3bf2da4-f582-4c5c-be79-f722ebb37fe9)
 
@@ -10,6 +11,16 @@ Painterly materials
 - https://www.youtube.com/watch?v=A6PasPeE3KU&ab_channel=GTMDesigns
 - https://www.youtube.com/watch?v=4n6itvNKq7A&ab_channel=DrBlender
 
+
+
+Lego
+
+- https://www.youtube.com/watch?v=LrEHoaq6QFE&t=258s&ab_channel=JoeyCarlino
+- https://www.youtube.com/watch?v=x5VYhjd9Ngs&ab_channel=MotionDreams
+
+
+# VFX collection
+
 Procedural trails and game effects
 
 - https://www.youtube.com/watch?v=fHcuDamtc98&ab_channel=Simon3D
@@ -17,7 +28,11 @@ Procedural trails and game effects
 - ! https://www.youtube.com/watch?v=9ehbb93atqo&ab_channel=GreaseMonkey
 - https://www.youtube.com/watch?v=qtp0SqLOEuE&ab_channel=ProfessorGoo
 
-Lego
+# Geometry nodes collection
 
-- https://www.youtube.com/watch?v=LrEHoaq6QFE&t=258s&ab_channel=JoeyCarlino
-- https://www.youtube.com/watch?v=x5VYhjd9Ngs&ab_channel=MotionDreams
+- parametric shelf
+- voxelization
+- fractal
+- tesselation
+- nature-inspired
+- plant growth
