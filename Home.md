@@ -37,3 +37,4 @@ Procedural trails and game effects
 - nature-inspired
 - plant growth
 - selection
+- tiling
