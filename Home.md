@@ -16,3 +16,4 @@ Procedural trails and game effects
 Lego
 
 - https://www.youtube.com/watch?v=LrEHoaq6QFE&t=258s&ab_channel=JoeyCarlino
+- https://www.youtube.com/watch?v=x5VYhjd9Ngs&ab_channel=MotionDreams
