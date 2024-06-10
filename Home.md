@@ -1,3 +1,7 @@
+
+![image](https://github.com/apetsiuk/Blender-Materials-Compositing-GeometryNodes/assets/35607411/f3bf2da4-f582-4c5c-be79-f722ebb37fe9)
+
+
 Painterly materials
 
 - https://www.youtube.com/watch?v=UfSw6428bcc&ab_channel=SouthernShotty
