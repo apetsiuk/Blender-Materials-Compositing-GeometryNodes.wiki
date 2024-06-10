@@ -12,3 +12,7 @@ Procedural trails and game effects
 - https://www.youtube.com/watch?v=uIthYMgWM0Q&t=407s&ab_channel=Ducky3D
 - ! https://www.youtube.com/watch?v=9ehbb93atqo&ab_channel=GreaseMonkey
 - https://www.youtube.com/watch?v=qtp0SqLOEuE&ab_channel=ProfessorGoo
+
+Lego
+
+- https://www.youtube.com/watch?v=LrEHoaq6QFE&t=258s&ab_channel=JoeyCarlino
