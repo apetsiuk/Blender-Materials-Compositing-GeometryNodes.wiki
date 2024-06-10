@@ -5,3 +5,10 @@ Painterly materials
 - https://www.youtube.com/watch?v=Se0SSiaGwSc&list=PLP22Ejyue-rLX7XknxV0MosImkquxj8i1&ab_channel=DoubleGum
 - https://www.youtube.com/watch?v=A6PasPeE3KU&ab_channel=GTMDesigns
 - https://www.youtube.com/watch?v=4n6itvNKq7A&ab_channel=DrBlender
+
+Procedural trails and game effects
+
+- https://www.youtube.com/watch?v=fHcuDamtc98&ab_channel=Simon3D
+- https://www.youtube.com/watch?v=uIthYMgWM0Q&t=407s&ab_channel=Ducky3D
+- ! https://www.youtube.com/watch?v=9ehbb93atqo&ab_channel=GreaseMonkey
+- https://www.youtube.com/watch?v=qtp0SqLOEuE&ab_channel=ProfessorGoo
