@@ -36,3 +36,4 @@ Procedural trails and game effects
 - tesselation
 - nature-inspired
 - plant growth
+- selection
