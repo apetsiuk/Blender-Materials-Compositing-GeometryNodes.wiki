@@ -38,3 +38,10 @@ Procedural trails and game effects
 - plant growth
 - selection
 - tiling
+
+https://www.youtube.com/watch?v=p4rwhifXNCw&ab_channel=Erindale
+
+https://www.youtube.com/watch?v=5uFIeEFoXO8&ab_channel=Retroshaper
+
+https://www.youtube.com/watch?v=U0-hAieXz68&ab_channel=JoeyCarlino
+
