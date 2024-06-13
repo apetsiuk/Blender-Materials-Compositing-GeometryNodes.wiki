@@ -38,6 +38,7 @@ Procedural trails and game effects
 - plant growth
 - selection
 - tiling
+- topology ([1](https://www.youtube.com/watch?v=WTQ7mgGF1zE&ab_channel=Chong3D), [2](https://www.youtube.com/watch?v=UOkrB09xkBY&ab_channel=Ducky3D), [3](https://www.youtube.com/watch?v=aJW8aroznqM&ab_channel=Ducky3D))
 
 https://www.youtube.com/watch?v=p4rwhifXNCw&ab_channel=Erindale
 
