@@ -46,3 +46,5 @@ https://www.youtube.com/watch?v=5uFIeEFoXO8&ab_channel=Retroshaper
 
 https://www.youtube.com/watch?v=U0-hAieXz68&ab_channel=JoeyCarlino
 
+- Image to instance https://www.youtube.com/watch?v=244ZbIGANGk&ab_channel=Khamurai
+
